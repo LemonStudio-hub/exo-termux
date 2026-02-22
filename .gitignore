@@ -35,3 +35,4 @@ Thumbs.db
 # Package files
 *.deb.sig
 *.deb.asc
+*.deb
